@@ -1,4 +1,4 @@
-# Protex Multi-Region Networking
+# Protex Man-in-the-middle obs
 
 Terraform for the networking layer of a central, multi-region observability
 platform. There's one central hub account and four regional stacks (EU, US, CA,
