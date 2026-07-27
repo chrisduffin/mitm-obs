@@ -10,7 +10,6 @@ its region.
 
 ```
 modules/
-  vpc/                  reusable VPC: subnets, NAT, route tables, flow logs
   vpc_peering/          cross-account/region peering (what the brief asked for)
   privatelink_service/  provider side: NLB-backed endpoint service, in the spoke
   privatelink_endpoint/ consumer side: interface endpoint, in a hub region
